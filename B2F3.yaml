@@ -1,0 +1,42 @@
+- name: B2_Floor3
+  depot_label: Staircase3
+  outside_label: OutsideB2_F3
+
+  rooms:
+    - ExamRoom2
+    - ExamRoom1
+    - ReceptionArea
+    - WaitingRoom
+    - LockedDrugRoom
+    - DoctorOffice
+    - CTRoom
+    - Washroom
+
+  coords:
+    Staircase3: [0, 0]
+    ExamRoom2: [-3, 5]
+    ExamRoom1: [-9, -5]
+    ReceptionArea: [-15, -5.5]
+    WaitingRoom: [-21, -5.5]
+    LockedDrugRoom: [-21.5, -15]
+    DoctorOffice: [-16.5, -15]
+    CTRoom: [-9, -15]
+    Washroom: [-1.5, -15]
+
+    ExitF3A: [-24, -12]
+
+    OutsideB2_F3: [0, 0]
+
+  exit_points:
+    - [0, 0]        # Staircase3 as exit
+    - [-24, -12]    # Exit F3A
+
+  room_types:
+    ExamRoom2: exam
+    ExamRoom1: exam
+    ReceptionArea: office
+    WaitingRoom: office
+    LockedDrugRoom: drug
+    DoctorOffice: office
+    CTRoom: lab
+    Washroom: washroom

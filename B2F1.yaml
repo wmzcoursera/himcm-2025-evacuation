@@ -1,0 +1,40 @@
+- name: B2_Floor1
+  depot_label: Staircase1
+  outside_label: OutsideB2_F1
+
+  rooms:
+    - NapRoom
+    - Washroom
+    - Playroom
+    - Hallway
+    - StaffRoom
+    - ParentRoom
+
+  coords:
+    Staircase1: [0, 0]
+    NapRoom: [-7, -5]
+    Washroom: [-12, -2]
+    Playroom: [-19, -5]
+    Hallway: [-12, -9]
+    StaffRoom: [-5, -15]
+    ParentRoom: [-17, -15]
+
+    ExitF1A: [-24, -9]
+    ExitF1B: [-12, -18]
+    ExitF1C: [0, -8]
+
+    OutsideB2_F1: [0, 0]
+
+  exit_points:
+    - [0, 0]
+    - [-24, -9]
+    - [-12, -18]
+    - [0, -8]
+
+  room_types:
+    NapRoom: daycare
+    Playroom: daycare
+    ParentRoom: daycare
+    StaffRoom: office
+    Washroom: washroom
+    Hallway: storage

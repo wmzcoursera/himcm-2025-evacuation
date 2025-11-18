@@ -1,0 +1,59 @@
+- name: B3_Floor1_Left
+  depot_label: StairB3F1R
+  outside_label: OutsideB3_F1L
+
+  rooms:
+    - Library1
+    - Library2
+    - LibraryOffice
+    - StorageL1
+    - StorageL2
+    - Washroom
+    - LowerContainer
+    - KTStorage
+    - Stage
+    - Corridor4
+    - Backstage
+    - BackstageWashroom
+    - Auditorium
+
+  coords:
+    StairB3F1R: [0, 0]
+    Library1: [-5, -5]
+    Library2: [-25, -6]
+    LibraryOffice: [-25, -0.5]
+    StorageL1: [-27.5, -13.5]
+    StorageL2: [-17.5, -15]
+    Washroom: [-7, -12.5]
+    LowerContainer: [6.5, -8]
+    KTStorage: [6.5, -16.5]
+    Stage: [28, -5]
+    Corridor4: [40.5, -1]
+    Backstage: [64, -6]
+    BackstageWashroom: [65, -8.5]
+    Auditorium: [39, -15]
+
+    ExitA: [-15, 0]
+    ExitB: [38.0, 0]
+
+    OutsideB3_F1L: [0, 0]
+
+  exit_points:
+    - [0, 0]       # StairB3F1R as exit
+    - [-15, 0]     # Exit A
+    - [38.0, 0]    # Exit B
+
+  room_types:
+    Library1: office
+    Library2: office
+    LibraryOffice: office
+    StorageL1: storage
+    StorageL2: storage
+    Washroom: washroom
+    LowerContainer: office
+    KTStorage: storage
+    Stage: office
+    Corridor4: office
+    Backstage: storage
+    BackstageWashroom: washroom
+    Auditorium: auditorium

@@ -1,0 +1,33 @@
+- name: B3_Floor2_Right
+  depot_label: StairB3F2R
+  outside_label: OutsideB3_F2R
+
+  rooms:
+    - Room1
+    - Bath1
+    - Room2
+    - Room3
+    - Bath2
+    - Room4
+
+  coords:
+    StairB3F2R: [0, 0]
+    Room1: [-3, -3]
+    Bath1: [-3, -8]
+    Room2: [-3, -13]
+    Room3: [-3, -20]
+    Bath2: [-3, -24]
+    Room4: [-3, -28]
+
+    OutsideB3_F2R: [0, 0]
+
+  exit_points:
+    - [0, 0]       # StairB3F2R is the only exit
+
+  room_types:
+    Room1: office
+    Bath1: washroom
+    Room2: office
+    Room3: office
+    Bath2: washroom
+    Room4: office

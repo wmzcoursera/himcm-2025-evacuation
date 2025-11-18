@@ -1,0 +1,75 @@
+- name: B3_Floor1_Right
+  depot_label: StairB3F1R
+  outside_label: OutsideB3_F1R
+
+  rooms:
+    - Room1
+    - Bath1
+    - Room2
+    - Room3
+    - Bath2
+    - Room4
+    - DayRoom
+    - Corridor1
+    - Corridor2
+    - Corridor3
+    - ESSLab
+    - ESSStorage
+    - ESSOffice
+    - BioLab
+    - PhysicsLab
+    - ChemStorage
+    - ChemLab
+
+  coords:
+    StairB3F1R: [0, 0]
+    Room1: [-3, -3]
+    Bath1: [-3, -8]
+    Room2: [-3, -13]
+    Room3: [-3, -20]
+    Bath2: [-3, -24]
+    Room4: [-3, -28]
+    DayRoom: [3, 5]
+    Corridor1: [-6, 1]
+    Corridor2: [-12.5, 3]
+    Corridor3: [-25, 6]
+    ESSLab: [-15, 11]
+    ESSStorage: [-20, 11]
+    ESSOffice: [-22, 11]
+    BioLab: [-14, 2]
+    PhysicsLab: [-24, 2]
+    ChemStorage: [-29, 2]
+    ChemLab: [-33, 2]
+
+    ExitD: [-13, -0.5]
+    ExitG: [-37.5, 2]
+    ExitE: [-27, 19]
+    ExitF: [-13, 10]
+
+    OutsideB3_F1R: [0, 0]
+
+  exit_points:
+    - [0, 0]          # StairB3F1R as exit
+    - [-13, -0.5]     # Exit D
+    - [-37.5, 2]      # Exit G
+    - [-27, 19]       # Exit E
+    - [-13, 10]       # Exit F
+
+  room_types:
+    Room1: office
+    Bath1: washroom
+    Room2: office
+    Room3: office
+    Bath2: washroom
+    Room4: office
+    DayRoom: office
+    Corridor1: office
+    Corridor2: office
+    Corridor3: office
+    ESSLab: lab
+    ESSStorage: storage
+    ESSOffice: office
+    BioLab: lab
+    PhysicsLab: lab
+    ChemStorage: storage
+    ChemLab: lab

@@ -1,0 +1,39 @@
+- name: B2_Floor2
+  depot_label: Stair2
+  outside_label: OutsideB2_F2
+
+  rooms:
+    - MainOffice1
+    - Office3
+    - Lab1
+    - LockedChemRoom
+    - Office4
+    - MainOffice2
+    - Washroom
+
+  coords:
+    Stair2: [0, 0]
+    MainOffice1: [-3, -3]
+    Office3: [-11, -3]
+    Lab1: [-19, -3]
+    LockedChemRoom: [-21, -15]
+    Office4: [-15, -15]
+    MainOffice2: [-7, -15]
+    Washroom: [-17, -1]
+
+    ExitF2A: [-24, -9]
+
+    OutsideB2_F2: [0, 0]
+
+  exit_points:
+    - [0, 0]       # Stair2 as exit
+    - [-24, -9]    # Exit F2A
+
+  room_types:
+    MainOffice1: office
+    Office3: office
+    Lab1: lab
+    LockedChemRoom: lab
+    Office4: office
+    MainOffice2: office
+    Washroom: washroom

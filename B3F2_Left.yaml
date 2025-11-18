@@ -1,0 +1,35 @@
+- name: B3_Floor2_Left
+  depot_label: StairB3F2L
+  outside_label: OutsideB3_F2L
+
+  rooms:
+    - Container
+    - Kitchen
+    - StorageK
+    - Washroom
+    - Corridor
+
+  coords:
+    StairB3F2L: [0, 0]
+    Container: [-20, -12.5]
+    Kitchen: [-19, -30]
+    StorageK: [-15, -30]
+    Washroom: [10, -29]
+    Corridor: [12, -34]
+
+    ExitB3F2A: [-45, -11]
+    ExitB3F2B: [15, -35]
+
+    OutsideB3_F2L: [0, 0]
+
+  exit_points:
+    - [0, 0]        # StairB3F2L original exit
+    - [-45, -11]    # Exit B3 F2 A
+    - [15, -35]     # Exit B3 F2 B
+
+  room_types:
+    Container: kantina
+    Kitchen: storage
+    StorageK: storage
+    Washroom: washroom
+    Corridor: office
